@@ -1,8 +1,6 @@
 ## 🔗 Live Demo
 
-🚀 **Deployed version:** [thesalmxn.github.io/web-frontend-projects/TRAVELLER](https://thesalmxn.github.io/web-frontend-projects/TRAVELLER)
-
-An AI-powered portfolio with a context-aware assistant built on **Groq** (`openai/gpt-oss-20b`)
+🚀 **Deployed version:** [thesalmxn.github.io/web-frontend-projects/TRAVELLER/home.html](https://thesalmxn.github.io/web-frontend-projects/TRAVELLER/home.html)
 
 
 
