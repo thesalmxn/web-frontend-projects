@@ -56,7 +56,7 @@ jobs:
           <body>
             <h1>My Web Projects</h1>
             <ul>
-              <li><a href="TRAVELLER/">TRAVELLER</a></li>
+              <li><a href="TRAVELLER/home.html/">TRAVELLER</a></li>
               <li><a href="Resume/">Resume</a></li>
               <li><a href="Ecom/">Ecom</a></li>
             </ul>
